@@ -11,3 +11,6 @@ enableRobotsTXT = true
 [taxonomies]
   tag = "tags"
   category = "categories"
+
+[params]
+description = "Comprehensive guide to Michelin-starred and Bib Gourmand restaurants worldwide. Cuisine types, price ranges, and insider tips."

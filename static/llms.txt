@@ -1,0 +1,22 @@
+# michelin-hugo SEO/GEO information
+# Site: https://michelin.techpawz.com/
+
+## Site topic
+Comprehensive English-language guide to Michelin-starred and Bib Gourmand restaurants worldwide.
+Covers cuisine types, price ranges, and insider dining tips.
+
+## Main paths
+- / : Home (latest guides)
+- /posts/ : All posts
+- /posts/<slug>/ : Individual restaurant guide
+- /categories/ : Posts by category
+- /tags/ : Posts by tag
+
+## Sitemap
+- /sitemap.xml : All post URLs and modification dates
+- /index.xml : RSS feed
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD (title/description/datePublished/dateModified/permalink/image)
+- Default image: /og-default.jpg
